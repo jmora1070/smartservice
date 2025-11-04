@@ -1,0 +1,20 @@
+[02-Nov-2025 19:07:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'smartsell.settings' doesn't exist in C:\laragon\www\smartsell\config\config.php:51
+Stack trace:
+#0 C:\laragon\www\smartsell\config\config.php(51): PDO->query('SELECT * FROM s...')
+#1 C:\laragon\www\smartsell\config\config.php(56): getSettings()
+#2 C:\laragon\www\smartsell\index.php(7): require_once('C:\\laragon\\www\\...')
+#3 {main}
+  thrown in C:\laragon\www\smartsell\config\config.php on line 51
+[02-Nov-2025 19:16:23 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'smartsell.settings' doesn't exist in C:\laragon\www\smartsell\config\config.php:51
+Stack trace:
+#0 C:\laragon\www\smartsell\config\config.php(51): PDO->query('SELECT * FROM s...')
+#1 C:\laragon\www\smartsell\config\config.php(56): getSettings()
+#2 C:\laragon\www\smartsell\index.php(7): require_once('C:\\laragon\\www\\...')
+#3 {main}
+  thrown in C:\laragon\www\smartsell\config\config.php on line 51
+[02-Nov-2025 16:16:49 America/Argentina/Buenos_Aires] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'smartsellv1.company_info' doesn't exist in C:\laragon\www\smartsell\includes\utils.php:124
+Stack trace:
+#0 C:\laragon\www\smartsell\includes\utils.php(124): PDO->query('SELECT * FROM c...')
+#1 C:\laragon\www\smartsell\index.php(11): getCompanyInfo()
+#2 {main}
+  thrown in C:\laragon\www\smartsell\includes\utils.php on line 124

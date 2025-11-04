@@ -1,0 +1,2 @@
+sku,name,description,category_id,price,cost_price,stock_quantity,min_stock,max_stock,reorder_level,supplier_id,image_path,active_in_store
+000022,Asistencia 2,Asistencia general.,6,2000.00,0.00,1000,10,200,50,1,/uploads/products/asistencia.png,1
